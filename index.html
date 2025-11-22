@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Onésime HOUNSOU</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff8a00, #e52e71);
+            color: #fff;
+        }
+        header {
+            text-align: center;
+            padding: 80px 20px;
+        }
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(8px);
+        }
+        h2 {
+            margin-bottom: 15px;
+        }
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skill {
+            background: rgba(255, 255, 255, 0.3);
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            opacity: 0.8;
+        }
+            @media (max-width: 600px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+            header p {
+                font-size: 1rem;
+            }
+            .card {
+                padding: 15px;
+            }
+            .skills-list {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .skill {
+                width: 100%;
+                text-align: center;
+            }
+            img {
+                width: 120px !important;
+                height: 120px !important;
+            }
+            a[download] {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://via.placeholder.com/150" alt="Photo de profil" style="width:150px;height:150px;border-radius:50%;border:4px solid #fff;margin-bottom:20px;" />
+        <h1>Onésime HOUNSOU</h1>
+        <p>Développeur Web & Juriste (Licence) — Passionné par le numérique</p>
+        <a href="#" download style="display:inline-block;margin-top:20px;padding:12px 25px;background:#fff;color:#e52e71;font-weight:bold;border-radius:8px;text-decoration:none;">Télécharger mon CV</a>
+    </header>
+
+    <section>
+        <div class="card">
+            <h2>À propos</h2>
+            <p>
+                Je suis Onésime HOUNSOU, développeur web en formation et juriste avec un niveau licence.
+                Je crée des interfaces modernes, colorées et intuitives. Ceci est un portfolio pour
+                poser les bases de mon identité numérique.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Compétences</h2>
+            <div class="skills-list">
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">JavaScript (bases)</span>
+                <span class="skill">Git & GitHub</span>
+                <span class="skill">Rédaction juridique</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Projets</h2>
+            <p>Aucun projet pour le moment — ceci est une version d’essai. Vous trouverez bientôt ici mes réalisations.</p>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 — Portfolio d’essai de Onésime HOUNSOU
+    
+    <!-- Section Contact -->
+    <section>
+        <div class="card">
+            <h2>Contact</h2>
+            <p>Envie de collaborer ou d'échanger ? Contactez-moi :</p>
+            <p>Email : <strong>onesimeonesime1@gmail.com</strong></p>
+            <p>Téléphone : <strong>+229 01 96 59 65 54</strong></p>
+        </div>
+    </section>
+
+    <footer>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
